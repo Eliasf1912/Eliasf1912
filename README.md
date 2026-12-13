@@ -8,10 +8,10 @@ Je suis Elias, développeur fullstack en Mastère Ingénierie du Web à l'ESGI.
 
 | Projet | Description | Stack |
 |---|---|---|
-| [Homee'z](LIEN) | Appli de gestion du foyer : tâches, agenda, finances | Next.js, NestJS, PostgreSQL, Playwright |
-| [ConsignArt](LIEN) | API B2B de consignation d'œuvres d'art pour galeries | NestJS, PostgreSQL, TypeORM, Jest |
-| [E-commerce en Go](LIEN) | Boutique en ligne de commande, accessible en SSH | Go, PostgreSQL, Docker |
-| [API Salle de sport](LIEN) | Gestion d'une salle de sport avec badges et récompenses | Express, MongoDB |
+| [Homee'z](https://github.com/homee-z/app) | Appli de gestion du foyer : tâches, agenda, finances | Next.js, NestJS, PostgreSQL, Playwright |
+| [ConsignArt](https://github.com/rosves/ConsignArt) | API B2B de consignation d'œuvres d'art pour galeries | NestJS, PostgreSQL, TypeORM, Jest |
+| [E-commerce en Go](https://github.com/rosves/ConsignArt) | Boutique en ligne de commande, accessible en SSH | Go, PostgreSQL, Docker |
+| [API Salle de sport](https://github.com/rosves/CommeUnHomme) | Gestion d'une salle de sport avec badges et récompenses | Express, MongoDB |
 
 ## Expérience
 
